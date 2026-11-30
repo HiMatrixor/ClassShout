@@ -1,17 +1,17 @@
 {
-  "version": "1.7.0",
-  "date": "2026-11-26",
+  "version": "1.7.1",
+  "date": "2026-11-30",
   "notes": [
-    "云端专用：服务器地址和教室密钥已写进软件，接收端启动即连，老师端打开就是登录页，都不用再填",
-    "彻底删除局域网功能：本机开服、防火墙放行、手机热点、EasyTier 组网、自动搜索全部移除，安装包更小",
-    "安卓端按 CPU 架构拆分：arm64 版约 18MB（老手机 32 位版约 16MB），比原来的 52MB 小很多",
-    "控制面板精简为只读云端状态 + 班级显示/语音/更新设置，不再需要选择运行模式",
-    "继承 v1.6.0 云端能力：教室电脑只主动连服务器、不开端口，学校、家里、4G 都能用"
+    "修复版本号误显示 1.5.0 的问题，关于页与更新检查现在正确显示 1.7.1",
+    "修复无法添加多个教室：一台服务器现在支持多个班级，各自独立密钥、账号、接收端与喊话记录",
+    "登录页可选班级，班主任还能点「新建班级」并拿到教室密钥和 admin 初始密码",
+    "接收端控制面板可填写本教室密钥，保存后立即重连，默认班级仍免填写",
+    "继续保持云端专用、不依赖校园局域网；安卓包按 CPU 架构拆分，体积更小"
   ],
   "downloads": {
-    "receiverWindows": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.0/ClassShout-Receiver-Windows.zip",
-    "senderWindows": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.0/ClassShout-Sender-Windows.zip",
-    "senderAndroid": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.0/ClassShout-Sender-Android-v1.7.0.apk"
+    "receiverWindows": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.1/ClassShout-Receiver-Windows.zip",
+    "senderWindows": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.1/ClassShout-Sender-Windows.zip",
+    "senderAndroid": "https://github.com/HiMatrixor/ClassShout/releases/download/v1.7.1/ClassShout-Sender-Android-v1.7.1.apk"
   },
   "releasePage": "https://github.com/HiMatrixor/ClassShout/releases/latest"
 }
